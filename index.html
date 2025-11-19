@@ -1,0 +1,800 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>علی مومنی - وبسایت مدرن و واکنش‌گرا</title>
+    
+    <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;700;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"> <script src="https://unpkg.com/scrollreveal"></script>
+
+    <style>
+:root {
+    --primary-blue: #4A69F0; 
+    --secondary-blue: #3A5BCB; 
+    --text-dark: #333333;      
+    --light-bg: #F0F3F7;       
+    --text-paragraph: #555;   
+    --bg-gradient-start: #e0f2f7; 
+    --bg-gradient-end: #f8e8e7;   
+    --card-bg: #ffffff;        
+    --shadow-light: 0 4px 15px rgba(0, 0, 0, 0.08); 
+    --shadow-hover: 0 8px 25px rgba(0, 0, 0, 0.15); 
+}
+
+body {
+    margin: 0;
+    font-family: 'Vazirmatn', Tahoma, sans-serif; 
+    direction: rtl; 
+    line-height: 1.6;
+    color: var(--text-dark);
+    background-color: #f7f9fc; 
+    overflow-x: hidden; 
+}
+
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+
+.main-header {
+    background: linear-gradient(135deg, var(--bg-gradient-start) 0%, var(--card-bg) 50%, var(--bg-gradient-end) 100%); 
+    padding-bottom: 80px;
+    position: relative;
+    overflow: hidden; 
+}
+
+
+.navbar {
+    padding-top: 25px; 
+    padding-bottom: 25px;
+}
+
+.navbar-content {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: var(--card-bg);
+    padding: 15px 30px;
+    border-radius: 15px;
+    box-shadow: var(--shadow-light); 
+    position: relative; 
+}
+
+
+.nav-links {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    gap: 30px; 
+}
+
+.nav-links li a {
+    text-decoration: none;
+    color: var(--text-dark);
+    font-size: 1.05em;
+    font-weight: 600;
+    transition: color 0.3s ease, transform 0.2s ease;
+    padding: 5px 0; 
+}
+
+.nav-links li a:hover {
+    color: var(--primary-blue); 
+    transform: translateY(-2px);
+}
+
+.phone-btn {
+    background-color: var(--light-bg);
+    color: var(--secondary-blue);
+    text-decoration: none;
+    padding: 10px 22px;
+    border-radius: 25px; 
+    font-weight: 700;
+    font-size: 1.05em;
+    transition: background-color 0.3s ease, transform 0.2s ease;
+    box-shadow: var(--shadow-light);
+    white-space: nowrap; 
+}
+
+.phone-btn:hover {
+    background-color: var(--primary-blue);
+    color: var(--card-bg);
+    transform: translateY(-2px);
+    box-shadow: var(--shadow-hover);
+}
+
+/* آواتار پروفایل */
+.profile-avatar img {
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 3px solid var(--primary-blue); 
+    box-shadow: 0 2px 8px rgba(74, 105, 240, 0.3);
+}
+
+.menu-toggle {
+    display: none;
+    font-size: 1.8em;
+    cursor: pointer;
+    color: var(--primary-blue);
+}
+
+.hero-section {
+    padding-top: 80px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 60px;
+}
+
+.hero-text-content {
+    flex: 1; 
+    max-width: 55%;
+}
+
+.headline {
+    color: var(--text-dark); 
+    font-size: 3.2em; 
+    font-weight: 900; 
+    margin-top: 0; 
+    margin-bottom: 25px;
+    line-height: 1.3;
+}
+
+.subtext {
+    color: var(--text-paragraph);
+    font-size: 1.2em;
+    line-height: 1.8;
+    margin-bottom: 40px;
+    max-width: 600px;
+}
+
+.cta-buttons {
+    display: flex;
+    gap: 25px;
+}
+
+.cta-buttons a {
+    padding: 16px 40px;
+    border-radius: 12px; 
+    font-weight: 700;
+    text-decoration: none;
+    transition: all 0.3s ease;
+    box-shadow: var(--shadow-light);
+    white-space: nowrap;
+}
+
+.btn-primary-cta { 
+    background-color: var(--primary-blue);
+    color: white;
+    border: none;
+    box-shadow: 0 8px 25px rgba(74, 105, 240, 0.5); 
+}
+
+.btn-primary-cta:hover {
+    background-color: var(--secondary-blue);
+    transform: translateY(-3px);
+    box-shadow: 0 12px 35px rgba(74, 105, 240, 0.6); 
+}
+
+.btn-secondary-cta { 
+    background-color: white;
+    color: var(--primary-blue);
+    border: 2px solid var(--primary-blue);
+}
+
+.btn-secondary-cta:hover {
+    background-color: var(--light-bg);
+    transform: translateY(-3px);
+    border-color: var(--secondary-blue);
+    color: var(--secondary-blue);
+}
+
+.hero-image-column {
+    flex: 1; 
+    text-align: center;
+    max-width: 45%;
+}
+
+.hero-image {
+    max-width: 100%;
+    height: auto;
+    display: block;
+    border-radius: 20px;
+    box-shadow: 0 10px 40px rgba(0, 0, 0, 0.15);
+}
+
+.skills-section {
+    padding: 80px 0;
+    text-align: center;
+    background-color: var(--light-bg);
+}
+
+.section-title {
+    font-size: 2.5em;
+    font-weight: 900;
+    color: var(--text-dark);
+    margin-bottom: 15px;
+}
+
+.section-subtitle {
+    font-size: 1.3em;
+    color: var(--text-paragraph);
+    margin-bottom: 60px;
+    max-width: 800px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.skills-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); 
+    gap: 30px;
+    margin-top: 50px;
+}
+
+.skill-card {
+    background-color: var(--card-bg);
+    padding: 30px 20px;
+    border-radius: 15px;
+    box-shadow: var(--shadow-light);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    min-height: 200px;
+}
+
+.skill-card:hover {
+    transform: translateY(-8px);
+    box-shadow: var(--shadow-hover);
+}
+
+.skill-card h2 {
+    font-size: 1.8em;
+    font-weight: 800;
+    color: var(--primary-blue);
+    margin-bottom: 10px;
+    margin-top: 0;
+}
+
+.skill-card p {
+    font-size: 1.1em;
+    color: var(--text-paragraph);
+    margin: 0;
+}
+
+.examples-section {
+    padding: 80px 0;
+    text-align: center;
+}
+
+.examples-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(350px, 1fr)); 
+    gap: 40px;
+    margin-top: 50px;
+}
+
+.example-card {
+    background-color: var(--card-bg);
+    border-radius: 15px;
+    box-shadow: var(--shadow-light);
+    overflow: hidden; 
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    text-align: center;
+}
+
+.example-card:hover {
+    transform: translateY(-8px);
+    box-shadow: var(--shadow-hover);
+}
+
+.example-card img {
+    width: 100%;
+    height: 250px; 
+    object-fit: cover;
+    display: block;
+    border-bottom: 1px solid #eee;
+}
+
+.example-card-content {
+    padding: 25px;
+}
+
+.example-card-content h3 {
+    font-size: 1.5em;
+    color: var(--text-dark);
+    margin-top: 0;
+    margin-bottom: 15px;
+}
+
+.example-link-btn {
+    display: inline-block;
+    text-decoration: none;
+    font-weight: 700;
+    padding: 10px 25px;
+    border-radius: 8px;
+    color: white;
+    background-color: var(--primary-blue);
+    transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+.example-link-btn:hover {
+    background-color: var(--secondary-blue);
+    transform: translateY(-2px);
+}
+
+.contact-section {
+    padding: 80px 0;
+    text-align: center;
+    background-color: var(--light-bg); 
+}
+
+.contact-block {
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 50px 30px;
+    border-radius: 20px;
+    background: var(--card-bg); 
+    box-shadow: var(--shadow-hover); 
+}
+
+.contact-block h2 {
+    font-size: 2.2em;
+    font-weight: 900;
+    color: var(--primary-blue);
+    margin-bottom: 20px;
+}
+
+.contact-info-list {
+    list-style: none;
+    padding: 0;
+    margin: 30px 0;
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    flex-wrap: wrap;
+    font-size: 1.1em;
+}
+
+.contact-info-list li {
+    font-weight: 600;
+    color: var(--text-dark);
+}
+
+.contact-info-list a {
+    color: var(--secondary-blue);
+    text-decoration: none;
+    transition: color 0.3s;
+}
+
+.contact-info-list a:hover {
+    color: var(--primary-blue);
+}
+
+.contact-cta-btn {
+    padding: 16px 40px;
+    border-radius: 12px;
+    font-weight: 700;
+    text-decoration: none;
+    transition: all 0.3s ease;
+    background-color: var(--primary-blue);
+    color: white;
+    border: none;
+    box-shadow: 0 8px 25px rgba(74, 105, 240, 0.5);
+    display: inline-block;
+    margin-top: 10px;
+}
+
+.contact-cta-btn:hover {
+    background-color: var(--secondary-blue);
+    transform: translateY(-3px);
+    box-shadow: 0 12px 35px rgba(74, 105, 240, 0.6);
+}
+
+.main-footer {
+    background-color: var(--text-dark);
+    color: var(--light-bg);
+    padding: 40px 0;
+    text-align: center;
+    font-size: 0.9em;
+}
+
+.main-footer a {
+    color: var(--primary-blue);
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+.main-footer a:hover {
+    color: var(--light-bg);
+}
+
+
+
+@media (max-width: 992px) {
+    
+    .navbar-content {
+        padding: 10px 20px;
+        justify-content: space-between;
+    }
+
+    .nav-links {
+        display: none;
+        flex-direction: column;
+        position: absolute;
+        top: 80px; 
+        left: 20px;
+        right: 20px;
+        background-color: var(--card-bg);
+        border-radius: 10px;
+        box-shadow: var(--shadow-hover);
+        padding: 20px 0;
+        z-index: 1000;
+        transform: translateY(-10px);
+        opacity: 0;
+        transition: opacity 0.3s ease, transform 0.3s ease;
+    }
+    
+    .nav-links.active {
+        display: flex;
+        transform: translateY(0);
+        opacity: 1;
+    }
+
+    .nav-links li {
+        text-align: center;
+        width: 100%;
+        padding: 8px 0;
+    }
+    
+    .nav-links li a {
+        display: block;
+        padding: 10px 0;
+        border-bottom: 1px solid var(--light-bg);
+    }
+    
+    .nav-links li:last-child a {
+        border-bottom: none;
+    }
+    
+    .menu-toggle {
+        display: block; 
+        order: -1; 
+    }
+    
+    .profile-avatar {
+        order: 1; 
+    }
+    
+    .contact-info {
+        order: 3; 
+    }
+
+    .phone-btn {
+        padding: 8px 15px; 
+        font-size: 1em;
+    }
+    
+    .hero-section {
+        flex-direction: column;
+        text-align: center;
+        padding-top: 40px;
+    }
+    
+    .hero-text-content, .hero-image-column {
+        max-width: 100%;
+    }
+    
+    .hero-image-column {
+        order: -1; 
+        margin-bottom: 40px;
+    }
+    
+    .headline {
+        font-size: 2.5em; 
+        margin-bottom: 20px;
+    }
+    .subtext {
+        font-size: 1.1em;
+        margin-bottom: 30px;
+    }
+    
+    .cta-buttons {
+        flex-direction: column; 
+        gap: 15px;
+        align-items: center;
+    }
+    
+    .cta-buttons a {
+        width: 80%; 
+        max-width: 300px;
+        padding: 14px 20px;
+    }
+    
+    .skills-grid, .examples-grid {
+        grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); 
+    }
+
+    .section-title {
+        font-size: 2em;
+    }
+    .section-subtitle {
+        font-size: 1.1em;
+    }
+}
+
+@media (max-width: 768px) {
+    .skills-grid, .examples-grid {
+        grid-template-columns: 1fr; 
+    }
+    
+    .headline {
+        font-size: 2em;
+    }
+    
+    .contact-info-list {
+        flex-direction: column; 
+        gap: 15px;
+    }
+    
+    .contact-block {
+        padding: 40px 20px;
+    }
+}
+
+@media (max-width: 480px) {
+    .headline {
+        font-size: 1.8em;
+    }
+    
+    .section-title {
+        font-size: 1.6em;
+    }
+
+    .navbar-content {
+        padding: 10px 15px;
+    }
+    
+    .phone-btn {
+        font-size: 0.9em;
+        padding: 6px 12px;
+    }
+    
+    .profile-avatar img {
+        width: 40px;
+        height: 40px;
+    }
+    
+    .cta-buttons a {
+        width: 100%;
+        max-width: none;
+    }
+}
+    </style>
+</head>
+<body>
+<header class="main-header">
+    <!-- <nav class="navbar">
+        <div class="container navbar-content">
+            <i class="fas fa-bars menu-toggle" id="menu-toggle"></i>
+            
+            <div class="profile-avatar">
+                <img src="avatar.jpg" alt="عکس پروفایل">
+            </div>
+
+            <ul class="nav-links" id="nav-links">
+                <li><a href="#">خانه</a></li>
+                <li><a href="#">تخصص من؟</a></li>
+                <li><a href="#">مهارت‌های من</a></li>
+                <li><a href="#">نمونه کارها</a></li>
+                <li><a href="#">ارتباط با من</a></li>
+                <li><a href="#">درباره من</a></li>
+            </ul>
+            
+            <div class="contact-info">
+                <a href="tel:09337555041" class="phone-btn">۰۹۳۳۷۵۵۵۰۴۱</a>
+            </div>
+        </div>
+    </nav> -->
+    
+    <div class="container hero-section">
+        <div class="hero-text-content reveal-left">
+            <h1 class="headline">یک وبسایت نسل جدید برای کسب و کار خودت ایجاد کن!</h1>
+            <p class="subtext">
+                من بهتون کمک می‌کنم تا وبسایت خودتون رو داشته باشید و فروشتون رو چندین برابر کنید؛ رشد کسب و کارتون رو به من بسپارید. تا آخر مسیر باهاتم...
+            </p>
+            <div class="cta-buttons">
+                <a href="#" class="btn-primary-cta">مشاهده نمونه کارها</a>
+                <a href="tel:09010783165" class="btn-secondary-cta">با من تماس بگیرید</a>
+            </div>
+        </div>
+        
+        <div class="hero-image-column reveal-right">
+            <img src="Gemini_Generated_Image_ulve7mulve7mulve.png" alt="تصویر طراحی وبسایت" class="hero-image">
+        </div>
+    </div>
+</header>
+
+<main>
+    <section class="skills-section">
+        <div class="container">
+            <h1 class="section-title reveal-top">مهارت‌های من چیست؟</h1>
+            <p class="section-subtitle reveal-top">
+                من در توسعه انواع وب در حوزه فروشگاهی، وبلاگ، شرکتی و پلتفرم‌های تعاملی تخصص دارم.
+            </p>
+            <div class="skills-grid">
+                <div class="skill-card reveal-bottom">
+                    <h2>HTML5</h2>
+                    <p>در سطح حرفه‌ای</p>
+                </div>
+                <div class="skill-card reveal-bottom delay-1">
+                    <h2>CSS3</h2>
+                    <p>در سطح حرفه‌ای</p>
+                </div>
+                <div class="skill-card reveal-bottom delay-2">
+                    <h2>JavaScript</h2>
+                    <p>در سطح حرفه‌ای</p>
+                </div>
+                <div class="skill-card reveal-bottom delay-3">
+                    <h2>jQuery</h2>
+                    <p>در سطح حرفه‌ای</p>
+                </div>
+                <div class="skill-card reveal-bottom delay-4">
+                    <h2>Responsive Design</h2>
+                    <p>طراحی برای تمامی دستگاه‌ها</p>
+                </div>
+                <div class="skill-card reveal-bottom delay-5">
+                    <h2>UI/UX Basics</h2>
+                    <p>مفاهیم پایه تجربه کاربری</p>
+                </div>
+                <div class="skill-card reveal-bottom delay-6">
+                    <h2>Git & GitHub</h2>
+                    <p>کنترل نسخه پروژه‌ها</p>
+                </div>
+                <div class="skill-card reveal-bottom delay-7">
+                    <h2>Optimization</h2>
+                    <p>بهینه‌سازی عملکرد سایت</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="examples-section">
+        <div class="container">
+            <h1 class="section-title reveal-top">با نمونه کارهای من آشنا شوید!</h1>
+            <p class="section-subtitle reveal-top">
+                در اینجا برخی از پروژه‌های اخیر من را مشاهده می‌کنید.
+            </p>
+            <div class="examples-grid">
+                
+                <div class="example-card reveal-bottom">
+                    <img src="Screenshot from 2025-11-19 11-56-45.png" alt="نمونه کار خودروفردآ">
+                    <div class="example-card-content">
+                        <h3>وبسایت خودروفردا</h3>
+                        <p>یک وبسایت نمایشگاهی مدرن و واکنش‌گرا برای صنعت خودرو.</p>
+                        <a href="https://khodrofarda.com" target="_blank" class="example-link-btn">مشاهده پروژه</a>
+                    </div>
+                </div>
+
+                <div class="example-card reveal-bottom delay-1">
+                    <img src="ali.png" alt="نمونه کار وبلاگ شخصی">
+                    <div class="example-card-content">
+                        <h3>وبلاگ شخصی</h3>
+                        <p>یک پلتفرم وبلاگ‌نویسی سبک و سریع با تمرکز بر تجربه کاربری.</p>
+                        <a href="#" class="example-link-btn">مشاهده پروژه</a>
+                    </div>
+                </div>
+                <div class="example-card reveal-bottom delay-2">
+                    <img src="bahar.png" alt="نمونه کار فروشگاهی">
+                    <div class="example-card-content">
+                        <h3>فروشگاه آنلاین</h3>
+                        <p>طراحی و توسعه یک فروشگاه اینترنتی کامل با قابلیت‌های پیشرفته.</p>
+                        <a href="#" class="example-link-btn">مشاهده پروژه</a>
+                    </div>
+                </div>
+                </div>
+        </div>
+    </section>
+</main>
+<section class="contact-section">
+        <div class="container">
+            <div class="contact-block reveal-bottom">
+                <h2>آماده‌اید پروژه‌ی رویایی خود را شروع کنید؟</h2>
+                <p class="section-subtitle" style="margin-bottom: 0;">
+                    برای صحبت در مورد ایده‌هایتان یا شروع همکاری، همین حالا با من تماس بگیرید.
+                </p>
+                
+                <ul class="contact-info-list">
+                    <li>
+                        📞 شماره تماس: <a href="tel:09010783165">09010783165</a>
+                    </li>
+                    <li>
+                        📧 ایمیل: <a href="mailto:moemeni138@gmail.com">moemeni138@gmail.com</a>
+                    </li>
+                </ul>
+
+                <a href="tel:09010783165" class="contact-cta-btn">📞 مستقیماً تماس بگیرید</a>
+            </div>
+        </div>
+    </section>
+</main>
+<footer class="main-footer">
+    <div class="container">
+        <p>&copy; 2024 علی مومنی. تمامی حقوق محفوظ است.</p>
+        <p>
+            <a href="#">سیاست حفظ حریم خصوصی</a> | 
+            <a href="#">شرایط استفاده</a>
+        </p>
+    </div>
+</footer>
+
+<script>
+
+    document.addEventListener('DOMContentLoaded', function () {
+        const menuToggle = document.getElementById('menu-toggle');
+        const navLinks = document.getElementById('nav-links');
+        
+        menuToggle.addEventListener('click', function() {
+            navLinks.classList.toggle('active');
+
+            if (navLinks.classList.contains('active')) {
+                menuToggle.classList.remove('fa-bars');
+                menuToggle.classList.add('fa-times');
+            } else {
+                menuToggle.classList.remove('fa-times');
+                menuToggle.classList.add('fa-bars');
+            }
+        });
+        
+        const links = navLinks.querySelectorAll('a');
+        links.forEach(link => {
+            link.addEventListener('click', function() {
+                navLinks.classList.remove('active');
+                menuToggle.classList.remove('fa-times');
+                menuToggle.classList.add('fa-bars');
+            });
+        });
+    });
+
+
+    ScrollReveal({ 
+        distance: '60px', 
+        duration: 1200,   
+        delay: 200,     
+        easing: 'cubic-bezier(.25, .46, .45, .94)', 
+        origin: 'bottom', 
+        mobile: false 
+    });
+
+    ScrollReveal().reveal('.reveal-top', { origin: 'top' });
+    ScrollReveal().reveal('.reveal-bottom', { origin: 'bottom' });
+    ScrollReveal().reveal('.reveal-left', { origin: 'left' });
+    ScrollReveal().reveal('.reveal-right', { origin: 'right' });
+
+    ScrollReveal().reveal('.delay-1', { delay: 300 });
+    ScrollReveal().reveal('.delay-2', { delay: 400 });
+    ScrollReveal().reveal('.delay-3', { delay: 500 });
+    ScrollReveal().reveal('.delay-4', { delay: 600 });
+    ScrollReveal().reveal('.delay-5', { delay: 700 });
+    ScrollReveal().reveal('.delay-6', { delay: 800 });
+    ScrollReveal().reveal('.delay-7', { delay: 900 });
+
+    ScrollReveal().reveal('.navbar-content', { 
+        delay: 100, 
+        distance: '20px', 
+        origin: 'top', 
+        duration: 800 
+    });
+</script>
+
+</body>
+</html>
